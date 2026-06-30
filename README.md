@@ -174,13 +174,17 @@ cd frontend && npm install && ng serve
 ```env
 PORT=3000
 WS_PORT=8080
+
 MQTT_BROKER_URL=mqtt://localhost:1883
 MQTT_TOPIC=telemetry/#
-MONGO_URI=<your-mongodb-atlas-uri>
+
+MONGO_URI=mongodb+srv://yousefhamdy1141_db_user:password12345@cluster0.oxewkvg.mongodb.net/iot_db?retryWrites=true&w=majority&appName=Cluster0
+
 INFLUX_URL=http://localhost:8086
-INFLUX_TOKEN=<your-token>
+INFLUX_TOKEN=my-secret-token-123
 INFLUX_ORG=my-org
 INFLUX_BUCKET=telemetry
+
 MAX_BUFFER_SIZE=10000
 ```
 
